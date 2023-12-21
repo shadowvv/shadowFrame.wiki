@@ -18,4 +18,4 @@
 # 使用Zookeeper实现命名服务思路
 
 ***
- [Oracal What Is a Naming Service?](https://docs.oracle.com/cd/E19683-01/816-4856/6mb1q0bga/index.html)
+ [Oracle What Is a Naming Service?](https://docs.oracle.com/cd/E19683-01/816-4856/6mb1q0bga/index.html)
